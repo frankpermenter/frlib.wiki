@@ -1,5 +1,6 @@
 This page gives examples arising in the study of sums-of-squares polynomials, borrowing
-code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS)
+code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).
+
 
 ```MATLAB
 x = sdpvar(1,1);
@@ -60,4 +61,12 @@ ops = sdpsettings(ops,'frlib.useQR',1);
 ops = sdpsettings(ops,'frlib.approx','dd');
 
 [sol,v,Q] = solvesos(sos(p),[],ops);
+```
+
+```
+-------------------------------------------------------------------------
+frlib: reductions found!
+-------------------------------------------------------------------------
+  Dim PSD constraint(s) (original):  17 8 8 9 11 8 6 7 11 6 8 7 11 7 7 6 
+  Dim PSD constraint(s) (reduced):   12 5 5 6 7 6 5 3 7 5 6 3 9 4 4 5 
 ```
