@@ -1,5 +1,8 @@
 This page gives examples arising in the study of sums-of-squares polynomials, borrowing
-code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  Each example illustrates the use of diagonally-dominant('dd') PSD approximations.  
+code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  
+
+
+Consider the following SOS program:
 
 ```MATLAB
 x = sdpvar(1,1);
@@ -25,7 +28,7 @@ we see it is not only block diagonal, but also low rank:
 ```
 
 It turns out the above matrix has rank 3, suggesting an equivalent 3x3 SDP can be formulated.
-Calling frlib with diagonally-dominant (dd) approximations successfully identifies this reformulation: 
+Calling frlib with diagonally-dominant (dd) approximations successfully identifies a 3x3 reformulation: 
 
 ```MATLAB
 ops = sdpsettings('solver','frlib');
@@ -38,6 +41,9 @@ frlib: reductions found!
   Dim PSD constraint(s) (original):  7 2 
   Dim PSD constraint(s) (reduced):   3 0 
 ```
+where the 2x2 block has been completely eliminated and the 7x7 block has been reduced to a 3x3 block.
+
+
 Considering a larger example from the same page:
 ```MATLAB
 x = sdpvar(1,1);
