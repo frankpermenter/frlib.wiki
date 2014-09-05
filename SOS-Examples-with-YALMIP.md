@@ -12,7 +12,7 @@ p = 12+y^2-2*x^3*y+2*y*z^2+x^6-2*x^3*z^2+z^4+x^2*y^2;
 
 [sol,v,Q] = solvesos(sos(p));
 ```
-Demonstrating p is a sum-of-squares amounts to solving a block-diagonal SDP with 7x7 and 2x2 blocks, where the block-diagonal structure arises from symmetries identified by YALMIP.  Inspecting the solution Q,we see it is not only block-diagonal, but also low rank:
+Demonstrating p is a sum-of-squares amounts to solving a block-diagonal SDP with 7x7 and 2x2 blocks, where the block-diagonal structure arises from symmetries identified by YALMIP.  Inspecting the solution Q, we see it is not only block-diagonal, but also low rank:
 
 ```
     12     0     0     0     0     0     0     0     0
