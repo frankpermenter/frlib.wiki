@@ -1,6 +1,5 @@
 This page gives examples arising in the study of sums-of-squares polynomials, borrowing
-code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).
-
+code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  Each example illustrates the use of diagonally-dominant('dd') PSD approximations.  
 
 ```MATLAB
 x = sdpvar(1,1);
