@@ -40,7 +40,7 @@ frlib: reductions found!
   Dim PSD constraint(s) (original):  7 2 
   Dim PSD constraint(s) (reduced):   3 0 
 ```
-where the 2x2 block has been completely eliminated and the 7x7 block has been reduced to a 3x3 block.
+where the 7x7 block has been reduced to a 3x3 block and the 2x2 block has been completely eliminated.
 
 
 More impressive simplifications are found using a larger example from the [YALMIP Wiki](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  Consider the following SOS program:
