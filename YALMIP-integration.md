@@ -1,5 +1,5 @@
-The latest development branch of YALMIP interfaces directly with frlib.  To use it, simply specify
-it as your solver of choice, e.g.:
+The latest development branch of YALMIP interfaces directly with frlib.  To use frlib within YALMIP, first
+install frlib.  Then, specify it as your solver of choice within your YALMIP script as is done in the following example:
 
 ```Matlab
     sdpvar y1 y2 y3 y4
