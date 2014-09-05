@@ -18,5 +18,5 @@ Upon execution, frlib will report reductions in problem size.  For the above exa
 ***frlib: reductions found!*** Size of PSD constraint(s):
 	Before:	4 
 	After:	2 
-```,
-indicating a 4-by-4 semidefinite constraint was converted into a 2-by-2.
+```
+This indicates a 4-by-4 semidefinite constraint was converted into a 2-by-2 semidefinite constraint.
