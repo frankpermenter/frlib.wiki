@@ -91,7 +91,7 @@ ops = sdpsettings(ops,'frlib.approx','dd');
 ```
 
 As we see, frlib converts a block-diagonal SDP of size 137x137 
-into one that is just a 92x92:
+into one that is just  92x92:
 ```
 -------------------------------------------------------------------------
 frlib: reductions found!
