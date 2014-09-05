@@ -19,4 +19,4 @@ Upon execution, frlib will report reductions in problem size.  For the above exa
 	Before:	4 
 	After:	2 
 ```
-This indicates a 4-by-4 semidefinite constraint was converted into a 2-by-2 semidefinite constraint.
+indicating a 4-by-4 semidefinite constraint was converted into a 2-by-2 semidefinite constraint.
