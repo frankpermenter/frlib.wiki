@@ -1,5 +1,5 @@
 This page gives examples arising in the study of sums-of-squares polynomials, borrowing
-code from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  
+code from the [YALMIP Wiki](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  
 
 
 Consider the following SOS program:
@@ -44,7 +44,7 @@ frlib: reductions found!
 where the 2x2 block has been completely eliminated and the 7x7 block has been reduced to a 3x3 block.
 
 
-More impressive simplifications are found using a larger example from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  Consider the following SOS program:
+More impressive simplifications are found using a larger example from the [YALMIP Wiki](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  Consider the following SOS program:
 
 ```MATLAB
 x = sdpvar(1,1);
