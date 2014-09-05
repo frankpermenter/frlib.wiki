@@ -44,7 +44,8 @@ frlib: reductions found!
 where the 2x2 block has been completely eliminated and the 7x7 block has been reduced to a 3x3 block.
 
 
-Considering a larger example from the same page:
+More impressive simplifications are found using a larger example from [YALMIP SOS Tutorial](http://users.isy.liu.se/johanl/yalmip/pmwiki.php?n=Examples.MoreSOS).  Consider the following SOS program:
+
 ```MATLAB
 x = sdpvar(1,1);
 y = sdpvar(1,1);
@@ -85,7 +86,6 @@ y^8*z^6+2*x^6*w^6+x^8*w^6+4*x^6*w^6*z^2+16*x^4*y^6*z^6*w^2+...
 8*z^6*y^6*x^4+4*z^6*y^6*w^2+8*x^2*y^8*z^6*w^2
 
 ops = sdpsettings('solver','frlib');
-ops = sdpsettings(ops,'frlib.useQR',1);
 ops = sdpsettings(ops,'frlib.approx','dd');
 
 [sol,v,Q] = solvesos(sos(p),[],ops);
