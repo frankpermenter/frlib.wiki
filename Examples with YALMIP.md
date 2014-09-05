@@ -14,8 +14,14 @@ ops = sdpsettings(ops,'frlib.approx','dd');
 
 [sol,v,Q] = solvesos(sos(p),[],ops);
 ```
-
-
+Yields the following reductions:
+```
+-------------------------------------------------------------------------
+frlib: reductions found!
+-------------------------------------------------------------------------
+  Dim PSD constraint(s) (original):  7 2 
+  Dim PSD constraint(s) (reduced):   3 0 
+```
 Considering a larger example from the same page:
 ```MATLAB
 x = sdpvar(1,1);
