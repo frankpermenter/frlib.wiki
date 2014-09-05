@@ -27,13 +27,11 @@ we see it is not only block diagonal, but also low rank:
 It turns out the above matrix has rank 3, suggesting an equivalent 3x3 SDP can be formulated.
 Calling frlib with diagonally-dominant (dd) approximations successfully identifies this reformulation: 
 
+```MATLAB
 ops = sdpsettings('solver','frlib');
-ops = sdpsettings(ops,'frlib.useQR',1);
-ops = sdpsettings(ops,'frlib.useQR',0);
 ops = sdpsettings(ops,'frlib.approx','dd');
 [sol,v,Q] = solvesos(sos(p),[],ops);
-
-```
+...
 -----------------------------------------------------------------
 frlib: reductions found!
 -----------------------------------------------------------------
