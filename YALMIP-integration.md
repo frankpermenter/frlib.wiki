@@ -15,7 +15,9 @@ install frlib.  Then, specify it as your solver of choice within your YALMIP scr
 
 Upon execution, frlib will report reductions in problem size.  For the above example, frlib reports the following:
 ```
-***frlib: reductions found!*** Size of PSD constraint(s):
+-------------------------------------------------------------------------
+frlib: reductions found! Size of PSD constraint(s):
+-------------------------------------------------------------------------
 	Before:	4 
 	After:	2 
 ```
