@@ -13,16 +13,15 @@ Demonstrating p is a sum-of-squares amounts to solving block-diagonal SDP with 7
 we see it is not only block diagonal, but also low rank:
 
 ```
-   12.0000         0         0         0         0         0         0         0         0
-         0    1.0000         0    1.0000         0         0   -1.0000         0         0
-         0         0         0         0         0         0         0         0         0
-         0    1.0000         0    1.0000         0         0   -1.0000         0         0
-         0         0         0         0    1.0000         0         0         0         0
-         0         0         0         0         0         0         0         0         0
-         0   -1.0000         0   -1.0000         0         0    1.0000         0         0
-         0         0         0         0         0         0         0         0         0
-         0         0         0         0         0         0         0         0         0
-
+    12     0     0     0     0     0     0     0     0
+     0     1     0     1     0     0    -1     0     0
+     0     0     0     0     0     0     0     0     0
+     0     1     0     1     0     0    -1     0     0
+     0     0     0     0     1     0     0     0     0
+     0     0     0     0     0     0     0     0     0
+     0    -1     0    -1     0     0     1     0     0
+     0     0     0     0     0     0     0     0     0
+     0     0     0     0     0     0     0     0     0
 ```
 
 It turns out the above matrix has rank 3, suggesting an equivalent 3x3 SDP can be formulated.
