@@ -13,11 +13,10 @@ it as your solver of choice, e.g.:
     stats = solvesdp(Constraint,Objective,ops);
 ```
 
-Upon execution, frlib will report reductions in problem size.  For the above example, frlib reports the following
-constraint
+Upon execution, frlib will report reductions in problem size.  For the above example, frlib reports the following:
 ```
 ***frlib: reductions found!*** Size of PSD constraint(s):
 	Before:	4 
 	After:	2 
-```
+```,
 indicating a 4-by-4 semidefinite constraint was converted into a 2-by-2.
