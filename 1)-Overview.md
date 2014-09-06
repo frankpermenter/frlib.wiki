@@ -2,10 +2,10 @@ This repo contains MATLAB code for pre-processing SDPs using techniques describe
 
 Given an SDP, the code searches for a lower dimensional face of the PSD cone containing the feasible set. If the search succeeds, the code reformulates the SDP explicitly over this face. This results in an SDP with "smaller" semidefinite constraints, i.e. if the original SDP contained a single nxn semidefinite constraint the reformulation will contain a single dxd constraint with d < n.
 
-The search space for a face is controlled by a specified approximation of the PSD cone.   The better approximation, the
-larger the search space.  By specifying the approximation, the user trade offs pre-processing effort with potential problem simplifications.
+The search space for a face is controlled by a specified approximation of the PSD cone.   The better approximation, the larger the search space.  By specifying the approximation, the user trade offs pre-processing effort with potential problem simplifications. Approximations currently supported are non-negative diagonal matrices and diagonally-dominant matrices, which reduce the search for a face to a linear program (LP).
 
-The code takes in a primal-dual SDP pair expressed using  SeDuMi formatted inputs A,b,c,K and supports pre-processing of  either the primal or the dual SDP. Approximations currently supported are non-negative diagonal matrices and diagonally-dominant matrices.
+## Inputs
+The code takes in a primal-dual SDP pair expressed using  SeDuMi formatted inputs A,b,c,K and supports pre-processing of either the primal or the dual SDP. 
 
 ## Setup
 To install frlib, clone the latest version to your machine and run 'setup.m' from the MATLAB command prompt.  This script updates your MATLAB path and checks that a valid LP solver is installed. Manually save the updates to your path if you want frlib to remain installed for future MATLAB sessions.
