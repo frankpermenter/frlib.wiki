@@ -90,8 +90,7 @@ ops = sdpsettings(ops,'frlib.approx','dd');
 [sol,v,Q] = solvesos(sos(p),[],ops);
 ```
 
-As we see, frlib converts a block-diagonal SDP of size 137x137 
-into one that is just  92x92:
+As we see, frlib significantly reduces the size of each block:
 ```
 -------------------------------------------------------------------------
 frlib: reductions found!
