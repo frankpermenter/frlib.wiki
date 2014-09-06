@@ -1,4 +1,3 @@
-#Overview
 This repo contains MATLAB code for pre-processing SDPs using techniques described in the paper *Partial facial reduction: simplified, equivalent SDPs via approximations of the PSD cone* by Permenter and Parrilo.  
 
 Given an SDP, the code searches for a lower dimensional face of the PSD cone containing the feasible set. If the search succeeds, the code reformulates the SDP explicitly over this face. This results in an SDP with "smaller" semidefinite constraints, i.e. if the original SDP contained a single nxn semidefinite constraint the reformulation will contain a single dxd constraint with d < n.
@@ -8,6 +7,8 @@ larger the search space.  By specifying the approximation, the user trade offs p
 
 The code takes in a primal-dual SDP pair expressed using  SeDuMi formatted inputs A,b,c,K and supports pre-processing of  either the primal or the dual SDP. Approximations currently supported are non-negative diagonal matrices and diagonally-dominant matrices.
 
+## Setup
+To install frlib, clone the latest version to your machine and run 'setup.m' from the MATLAB command prompt.  This script updates your MATLAB path and checks that a valid LP solver is installed. Manually save the updates to your path if you want frlib to remain installed for future MATLAB sessions.
 
 ## Example (reduction of primal):
 To perform reductions, one specifies a  PSD approximation and the SDP (primal or dual) one wishes to reduce. A typical use case is given below:
