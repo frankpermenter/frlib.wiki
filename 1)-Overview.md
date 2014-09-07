@@ -4,11 +4,13 @@ Given an SDP, the code searches for a lower dimensional face of the PSD cone con
 
 The search space for a face is controlled by a specified approximation of the PSD cone.   The better approximation, the larger the search space.  By specifying the approximation, the user trade offs pre-processing effort with potential problem simplifications. Approximations currently supported are non-negative diagonal matrices and  [diagonally-dominant](http://en.wikipedia.org/wiki/Diagonally_dominant_matrix) matrices, which reduce the search for a face to a linear program (LP).
 
-## Inputs
-The code takes in a primal-dual SDP pair expressed using  SeDuMi formatted inputs A,b,c,K and supports pre-processing of either the primal or the dual SDP. 
+ 
 
 ## Setup
 To install frlib, clone the latest version to your machine and run 'setup.m' from the MATLAB command prompt.  This script updates your MATLAB path and checks that a valid LP solver is installed. Manually save the updates to your path if you want frlib to remain installed for future MATLAB sessions.
+
+## Inputs
+The code takes in a primal-dual SDP pair expressed using  SeDuMi formatted inputs A,b,c,K.  Alternatively, one can interface frlib through the parser YALMIP. 
 
 ## Example (reduction of primal):
 To perform reductions, one specifies a  PSD approximation and the SDP (primal or dual) one wishes to reduce. A typical use case is given below:
