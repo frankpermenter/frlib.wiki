@@ -1,4 +1,4 @@
-This repo contains MATLAB code for pre-processing SDPs using the technique described in the paper [Partial facial reduction: simplified, equivalent SDPs via approximations of the PSD cone](http://arxiv.org/abs/1408.4685) by Permenter and Parrilo.
+This repo contains MATLAB code for pre-processing semidefinite programs (SDPs) using the technique described in the paper [Partial facial reduction: simplified, equivalent SDPs via approximations of the PSD cone](http://arxiv.org/abs/1408.4685) by Permenter and Parrilo.
 
 Given an SDP, the code searches for a lower dimensional face of the PSD cone containing the feasible set. If the search succeeds, the code reformulates the SDP explicitly over this face. This reformulation, or "reduced" SDP, has "smaller" semidefinite constraints and is therefore easier to solve.  For example, if the original SDP contains a single nxn semidefinite constraint, the reduced SDP contains a single dxd constraint with d < n.  
 
